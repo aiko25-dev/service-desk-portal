@@ -1,0 +1,29 @@
+## OS / Editor
+.DS_Store
+.idea
+.vscode
+
+## Env
+.env
+**/.env
+**/.env.local
+**/.env.production
+
+## Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## Build outputs
+backend/dist
+frontend/.next
+frontend/out
+
+## Prisma
+backend/prisma/migrations
+
+## Docker
+**/.docker/
+
